@@ -1,0 +1,504 @@
+{
+  "version": 1,
+  "masters": {
+    "opaque": "/Game/JsonMaterials/Masters/M_Master_Opaque",
+    "glass": "/Game/JsonMaterials/Masters/M_Master_Glass"
+  },
+  "destination": "/Game/JsonMaterials/Instances",
+  "materials": [
+    {
+      "name": "MI_Color_Red",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.8, 0.02, 0.02, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_orange",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.8, 0.4, 0.02, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_darkred",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [1, 0, 0, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_Blue",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.02, 0.1, 0.8, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_Green",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.03, 0.45, 0.06, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_Yellow",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.4,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.9, 0.6, 0.02, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_White",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.6,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.8, 0.8, 0.8, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Color_Black",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.6,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.02, 0.02, 0.02, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Gold",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.2,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [1.0, 0.766, 0.336, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Silver",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.15,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.972, 0.96, 0.915, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Copper",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.25,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.955, 0.637, 0.538, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Aluminum",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.35,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.913, 0.921, 0.925, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Iron",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.56, 0.57, 0.58, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Metal_Chrome",
+      "scalars": {
+        "Metallic": 1.0,
+        "Roughness": 0.05,
+        "EmissiveStrength": 0.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.55, 0.556, 0.554, 1.0],
+        "EmissiveColor": [0, 0, 0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Emissive_WarmWhite",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 10.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.05, 0.038, 0.023, 1.0],
+        "EmissiveColor": [1.0, 0.75, 0.45, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Emissive_NeonBlue",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 20.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.001, 0.015, 0.05, 1.0],
+        "EmissiveColor": [0.02, 0.3, 1.0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Emissive_NeonPink",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 20.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.05, 0.003, 0.023, 1.0],
+        "EmissiveColor": [1.0, 0.05, 0.45, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Emissive_NeonGreen",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 15.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.005, 0.05, 0.007, 1.0],
+        "EmissiveColor": [0.1, 1.0, 0.15, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Emissive_WarningRed",
+      "scalars": {
+        "Metallic": 0.0,
+        "Roughness": 0.5,
+        "EmissiveStrength": 12.0,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.05, 0.001, 0.001, 1.0],
+        "EmissiveColor": [1.0, 0.02, 0.01, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "MetallicTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": "",
+        "EmissiveTexture": ""
+      }
+    },
+    {
+      "name": "MI_Glass_Clear",
+      "scalars": {
+        "Opacity": 0.1,
+        "Roughness": 0.02,
+        "Specular": 0.5,
+        "IOR": 1.52,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.95, 0.98, 1.0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": ""
+      }
+    },
+    {
+      "name": "MI_Glass_Frosted",
+      "scalars": {
+        "Opacity": 0.35,
+        "Roughness": 0.55,
+        "Specular": 0.5,
+        "IOR": 1.52,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.9, 0.95, 1.0, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": ""
+      }
+    },
+    {
+      "name": "MI_Glass_TintedBlack",
+      "scalars": {
+        "Opacity": 0.7,
+        "Roughness": 0.05,
+        "Specular": 0.5,
+        "IOR": 1.52,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.02, 0.02, 0.025, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": ""
+      }
+    },
+    {
+      "name": "MI_Glass_Blue",
+      "scalars": {
+        "Opacity": 0.35,
+        "Roughness": 0.05,
+        "Specular": 0.5,
+        "IOR": 1.52,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.05, 0.25, 0.8, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": ""
+      }
+    },
+    {
+      "name": "MI_Glass_Green",
+      "scalars": {
+        "Opacity": 0.35,
+        "Roughness": 0.05,
+        "Specular": 0.5,
+        "IOR": 1.52,
+        "NormalStrength": 1.0,
+        "Tiling": 1.0
+      },
+      "vectors": {
+        "BaseColor": [0.05, 0.5, 0.2, 1.0]
+      },
+      "textures": {
+        "BaseColorTexture": "",
+        "RoughnessTexture": "",
+        "NormalTexture": ""
+      }
+    }
+  ]
+}
