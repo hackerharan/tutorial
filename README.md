@@ -2,6 +2,8 @@
 
 Create 24 material instances from one JSON file, with one click. This is the project from the video tutorial "Welcome to JSON Material Importer Tutorial" by Hariharan, Unreal Authorized Instructor.
 
+**Watch the tutorial:** [Epic Developer Community](https://dev.epicgames.com/community/learning/tutorials/mXG31/unreal-engine-welcome-to-json-material-importer-tutorial)
+
 ## What is inside
 
 | Path | What it is |
